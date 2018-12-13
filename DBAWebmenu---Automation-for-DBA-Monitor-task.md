@@ -97,17 +97,28 @@ Open Command Prompt(Admin) and execute below command
 
 	python manage.py createsuperuser and provide admin username, password and email address.
  
-	python manage.py runserver
+	python manage.py runserver 
 
 
-Application configurations
 
-Go to  admin page http://127.0.0.1:8000/admin and add same database user in dbaloginuser table. in this case, userid  as loadtest should be entered in this table. Addd additonal details like email,username,user status as "Active" and comments. 
+	Application configurations
+
+Go to admin page http://127.0.0.1:8000/admin and add same database user in dbaloginuser table. In this case, userid as loadtest should be entered in this table. 
+Add additional details like email,username,user status as "Active" and comments.
+ 
 Go to http://127.0.0.1:8000 which is home page.
+
 Click on Login(Left side panel) or http://127.0.0.1:8000/loginpage
-Provie input as ora12c as Database tns, loadtest as Database Login user id and loadtest as Login Password and click Login button.
-Now, go to the DBA Menu task(Left side panel) or http://127.0.0.1:8000/dbamenus/
-Click 27. Awr report for single/multi snap comparison  or http://127.0.0.1:8000/dbamenu/27
-input as ora12c againt DB Connect String, for Single Instance Snap choose AWR -Single Snap , enter instance id as  1 for single instance. 
+
+Provide input as ora12c as Database tns, loadtest as Database Login user id and loadtest as Password and click Login button.
+
+Now, go to the DBA Menu task(Left side panel) or http://127.0.0.1:8000/dbamenus/ 
+
+Click 27. AWR report for single/multi snap comparison  or http://127.0.0.1:8000/dbamenu/27 
+
+input as ora12c as DB Connect String, for Single Instance Snap choose AWR -Single Snap , enter instance id as  1 for single instance. 
+
 Also, enter start snap id and end snap id if you know else click awrsnapid button to get required start and end snap details and finally click to Run button.
-After few seconds, awr report will be generated in new tab/window.
+
+After few seconds, AWR report will be generated in new tab/window.
+
