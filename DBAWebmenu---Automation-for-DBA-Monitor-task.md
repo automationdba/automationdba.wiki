@@ -37,16 +37,14 @@
 
 6.		copy the application source code to the target/project folder 	git clone https://github.com/automationdba/automationdba.git Note : git should be pre-installed
 7.		Create super user/admin for application administration 	cd  automationdba Python manage.py createsuperuser and enter required information like username, password and email id
-8.		Run the application 	run the application by executing below command 
-python manage.py runserver
+8.		Run the application 	run the application by executing below command python manage.py runserver
 9.		Access the application url locally	http://127.0.0.1:8000/
 
 10.		Check database remote connectivity 	tnsping <remote_db_name> Note: if oracle client not installed then go to next step 
 11.		Install Oracle instant client	Download from https://www.oracle.com/technetwork/database/database-technologies/instant-client/overview/index.html Note: Only install if Oracle client/database not installed
 
 12.		Validate database remote connection    	sqlplus user/password@tns-string
-13.		Add database user details in application 	http://127.0.0.1:8000/admin
-add userid,email,username,status entry in dbaloginuser table Note;  Db userid field of this table  and database user should be same
+13.		Add database user details in application 	http://127.0.0.1:8000/admin add userid,email,username,status entry in dbaloginuser table Note;  Db userid field of this table  and database user should be same
 
 14.		Application Home Page	http://127.0.0.1:8000/homepage 
 
@@ -54,17 +52,20 @@ add userid,email,username,status entry in dbaloginuser table Note;  Db userid fi
 ## Running the Application testing from local server
 
 ●	Click the login link http://127.0.0.1:8000/loginpage 
+
 ●	Provide your database credentials include database connect string, userid and password.
+
 ●	There are more than 40 different Oracle database related task exist. Select the desired task.
+
 ●	Input DB Connect string as Oracle database tns connection string
+
 ●	Follow the other input and click Run Option.
+
 ●	SQL query based html report generates in new window.
+
 ●	There are almost 50+ various report can be generated thru this application. Such report helps during identify the Database related performance issues.
 
-
-
-
-FAQ (Scenario based installation and run the application)
+### FAQ (Scenario based installation and run the application)
 
 Question	Answer
 I would like to install dbawebmenu application in windows folder c:\oracle. As per the installation task, I have already downloaded python version 3.6.3 and installed at c:\python\python36 directory. Also, Oracle database name as ora12c remotely accessible with command sqlplus loadtest/loadtest@ora12c from c:\oracle folder. Moreover, loadtest database user already having DBA privileges.
