@@ -19,7 +19,9 @@
 
 ●	Provide key information during troubleshot/root cause analysis 
 
-●	Ideal during Oracle database Performance tuning analysis Getting Started (Installation steps)  	
+●	Ideal during Oracle database Performance tuning analysis 
+
+## Getting Started (Installation steps)  	
 
 	Description	Action
 1.		Install Python 3.6.3 and above version	download  from  below link and install software https://www.python.org/ftp/python/3.6.3/
@@ -43,17 +45,13 @@ python manage.py runserver
 11.		Install Oracle instant client	Download from https://www.oracle.com/technetwork/database/database-technologies/instant-client/overview/index.html Note: Only install if Oracle client/database not installed
 
 12.		Validate database remote connection    	sqlplus user/password@tns-string
-13.		Add database user details in application
-	http://127.0.0.1:8000/admin
-add userid,email,username,status entry in dbaloginuser table
+13.		Add database user details in application 	http://127.0.0.1:8000/admin
+add userid,email,username,status entry in dbaloginuser table Note;  Db userid field of this table  and database user should be same
 
-Note;  Db userid field of this table  and database user should be same
-
-14.		Application Home Page	http://127.0.0.1:8000/homepage
+14.		Application Home Page	http://127.0.0.1:8000/homepage 
 
 
-
-Running the Application testing from local server
+## Running the Application testing from local server
 
 ●	Click the login link http://127.0.0.1:8000/loginpage 
 ●	Provide your database credentials include database connect string, userid and password.
