@@ -3,24 +3,29 @@
 # (Automation for Oracle DBA Monitor task)
 
 
-### Scope
-### ●	Freeware django based web application which is useful  to Oracle Database administrator
-### ●	Template based various Oracle database related report generates which helps during production/operational support  to Oracle Databases
+## Scope
+ ●	Freeware django based web application which is useful  to Oracle Database administrator
 
-Overview
+ ●	Template based various Oracle database related report generates which helps during production/operational support  to Oracle Databases
+
+
+## Overview
+
 ●	Collection of Oracle database sql script which can be executed thru DBAWebmenu application
+
 ●	Most repetitive Oracle database related operational task included 
+
 ●	Most efficient when prompt database action required 
+
 ●	Provide key information during troubleshot/root cause analysis 
-●	Ideal during Oracle database Performance tuning analysis
-Getting Started (Installation steps)  	
+
+●	Ideal during Oracle database Performance tuning analysis Getting Started (Installation steps)  	
 
 	Description	Action
 1.		Install Python 3.6.3 and above version	download  from  below link and install software https://www.python.org/ftp/python/3.6.3/
 
 
-2.		Install Virtual environment for isolation of application specific libraries	Pip3 install virtualenv 
-virtualenv   <env_name>
+2.		Install Virtual environment for isolation of application specific libraries  Pip3 install virtualenv virtualenv   <env_name>
 
 3.		Activate virtual environment 	Windows:   <env_name>/Scripts/activate
 Linux:  source <env_name>/scripts/activate
