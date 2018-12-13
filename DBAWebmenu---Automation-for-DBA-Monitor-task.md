@@ -72,21 +72,33 @@ Now, I would like to generate AWR report for analysis of performance tuning issu
 
 ### Answer
 	You need to follow below steps first time for application installation and setup.
+
 Open Command Prompt(Admin) and execute below command
+
 	cd c:\oracle
+
 	c:\python\python36\Scripts\pip3 install  virtualenv
+
 	virtualenv c:\oracle\venv
+
 	cd c:\oracle\venv\Scripts
+
 	activate
+
 	(venv) cd c:\oracle
-	pip3 uninstall dj-database-url Django django-globals django-mysql gunicorn pytz whitenoise
-pip3 install dj-database-url==0.4.2  Django==2.0.2 django-globals==0.3.2  gunicorn=19.7.1 
-psycopg2==2.7.3.2 pytz==2018.7 whitenoise==3.3.1
+
+	pip3 uninstall dj-database-url Django django-globals django-mysql gunicorn pytz whitenoise pip3 install dj-database-url==0.4.2  Django==2.0.2 django-globals==0.3.2  gunicorn=19.7.1 psycopg2==2.7.3.2 pytz==2018.7 whitenoise==3.3.1
+
 	pip3 list
+
 	git clone https://github.com/automationdba/automationdba.git c:\oracle\
+
 	cd c:\oracle\automationdba
-	python manage.py createsuperuser and provide admin username, password and email address. 
+
+	python manage.py createsuperuser and provide admin username, password and email address.
+ 
 	python manage.py runserver
+
 
 Application configurations
 
