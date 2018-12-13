@@ -27,30 +27,20 @@
 
 2.		Install Virtual environment for isolation of application specific libraries  Pip3 install virtualenv virtualenv   <env_name>
 
-3.		Activate virtual environment 	Windows:   <env_name>/Scripts/activate
-Linux:  source <env_name>/scripts/activate
+3.		Activate virtual environment 	Windows:   <env_name>/Scripts/activate Linux:  source <env_name>/scripts/activate
 
 4.		Uninstall existing package	pip3 uninstall dj-database-url Django django-globals django-mysql gunicorn psycopg2 pytz whitenoise
 
 5.		Install application related required packages	pip3 install dj-database-url==0.4.2  Django==2.0.2 django-globals==0.3.2  psycopg2==2.7.3.2 pytz==2018.7 whitenoise==3.3.1 
 
-6.		copy the application source code to the target/project folder
-	git clone https://github.com/automationdba/automationdba.git
-
-Note : git should be pre-installed
-7.		Create super user/admin for application administration 	cd  automationdba
-Python manage.py createsuperuser and enter required information like username, password and email id
+6.		copy the application source code to the target/project folder 	git clone https://github.com/automationdba/automationdba.git Note : git should be pre-installed
+7.		Create super user/admin for application administration 	cd  automationdba Python manage.py createsuperuser and enter required information like username, password and email id
 8.		Run the application 	run the application by executing below command 
 python manage.py runserver
 9.		Access the application url locally	http://127.0.0.1:8000/
 
-10.		Check database remote connectivity 	tnsping <remote_db_name>
-
-
-Note: if oracle client not installed then go to next step 
-11.		Install Oracle instant client	Download from
-https://www.oracle.com/technetwork/database/database-technologies/instant-client/overview/index.html
-Note: Only install if Oracle client/database not installed
+10.		Check database remote connectivity 	tnsping <remote_db_name> Note: if oracle client not installed then go to next step 
+11.		Install Oracle instant client	Download from https://www.oracle.com/technetwork/database/database-technologies/instant-client/overview/index.html Note: Only install if Oracle client/database not installed
 
 12.		Validate database remote connection    	sqlplus user/password@tns-string
 13.		Add database user details in application
