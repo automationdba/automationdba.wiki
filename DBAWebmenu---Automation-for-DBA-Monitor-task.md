@@ -1,6 +1,5 @@
 #  DBAWebmenu
 # https://automationdba.herokuapp.com/
-# (Automation for Oracle DBA Monitor task)
 
 
 ## Scope
