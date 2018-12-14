@@ -64,7 +64,8 @@
 ●	There are almost 50+ various report can be generated thru this application. Such report helps during identify the Database related performance issues.
 
 
-Oracle DBA Automation task list
+## Oracle DBA Automation task list
+
 1, Current session(SID/Username/OS-User/Module)
 
 2, Session detail(SID)
