@@ -98,27 +98,51 @@ Oracle DBA Automation task list
 16, Latch Wait event
 
 17, Session Hist Top IO Query
+
 18, Session Hist Top CPU Usage Query
+
 19, Session Hist Top Obj Wait
+
 20, Session History(blocked/wait time)
+
 21, Session History(All sessions)
+
 22, Session history include execution details
+
 23, Query specific history sessions
+
 24, ADDM report(Between date)
+
 25, Archive Gap
+
 26, Alert log contents
+
 27, Awr report for single/multi snap comparison
+
 28, Temp Tablespace space
+
 29, Active All Sessions
+
 30, Active DML Session
+
 31, All Session(Active+Inactive+Sys)
+
 32, Long Open(Active/Inactive) Transaction
+
 33, Tablespace free space
+
 34, Wait class,event,sql_id between snap
+
 35, Undo space
+
 36, ASM DiskGroup Details
+
 37, ASM Disk Performance
+
 38, RMAN Backup
+
 39, Database Service Status
+
 40, View History Log Files
+
 99, Interactive Sql Monitor
